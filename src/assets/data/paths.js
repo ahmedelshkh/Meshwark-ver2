@@ -1,0 +1,172 @@
+export const paths = {
+    mansoura: [
+        {
+            id: "M1",
+            from: "سندوب",
+            to: "الجامعة",
+            stops: ["سندوب", "الجلاء", "المحطة", "الجمهورية", "الجامعة"],
+            estimatedTime: "15 - 20 ",
+            distance: 5,
+            nearest: ["الجامعة", "المستشفى الجامعي"],
+            cost: 10,
+            stationName: "محطة سندوب",
+            category: "داخلية"
+        },
+        {
+            id: "M2",
+            from: "المشاية",
+            to: "الجامعة",
+            stops: ["المشاية", "جيهان", "الجامعة"],
+            estimatedTime: "10 - 15 ",
+            distance: 3,
+            nearest: ["كلية الهندسة", "كلية الطب"],
+            cost: 8,
+            stationName: "محطة المشاية",
+            category: "داخلية"
+        },
+        {
+            id: "M3",
+            from: "المجزر",
+            to: "الجامعة",
+            stops: ["المجزر", "السكة الجديدة", "المشاية", "الجامعة"],
+            estimatedTime: "15 - 20 ",
+            distance: 4.5,
+            nearest: ["المستشفى الدولي", "حديقة شجرة الدر"],
+            cost: 9,
+            stationName: "محطة المجزر",
+            category: "داخلية"
+        },
+        {
+            id: "M4",
+            from: "الجلاء",
+            to: "ميدان الطيران",
+            stops: ["الجلاء", "المحطة", "المشاية", "ميدان الطيران"],
+            estimatedTime: "12 - 18 ",
+            distance: 4,
+            nearest: ["مستشفى الطيران", "مول الجامعة"],
+            cost: 8,
+            stationName: "محطة الجلاء",
+            category: "داخلية"
+        },
+        {
+            id: "M5",
+            from: "المحطة",
+            to: "المشاية",
+            stops: ["المحطة", "الجلاء", "المشاية"],
+            estimatedTime: "8 - 12 ",
+            distance: 2.5,
+            nearest: ["كورنيش النيل", "فندق الجامعة"],
+            cost: 7,
+            stationName: "محطة القطار",
+            category: "داخلية"
+        },
+        {
+            id: "R1",
+            from: "الجامعة",
+            to: "ميت خميس",
+            stops: ["الجامعة", "المشاية", "المجزر", "ميت خميس"],
+            estimatedTime: "25 - 30 ",
+            distance: 10,
+            nearest: ["الوحدة الصحية بميت خميس", "مدرسة الزراعة"],
+            cost: 12,
+            stationName: "محطة الجامعة",
+            category: "ريفية"
+        },
+        {
+            id: "R2",
+            from: "سندوب",
+            to: "شاوة",
+            stops: ["سندوب", "المجزر", "شاوة"],
+            estimatedTime: "20 - 25 ",
+            distance: 8,
+            nearest: ["الوحدة الصحية بشاوة", "مدرسة شاوة الإعدادية"],
+            cost: 11,
+            stationName: "محطة سندوب",
+            category: "ريفية"
+        },
+        {
+            id: "R3",
+            from: "الجامعة",
+            to: "بدين",
+            stops: ["الجامعة", "المشاية", "المجزر", "بدين"],
+            estimatedTime: "30 - 35 ",
+            distance: 12,
+            nearest: ["الوحدة الصحية ببدين", "مدرسة بدين الثانوية"],
+            cost: 14,
+            stationName: "محطة الجامعة",
+            category: "ريفية"
+        },
+        {
+            id: "R4",
+            from: "المحطة",
+            to: "بلقاس",
+            stops: ["المحطة", "الجلاء", "المشاية", "بلقاس"],
+            estimatedTime: "40 - 45 ",
+            distance: 20,
+            nearest: ["مجمع المصالح ببلقاس", "مستشفى بلقاس"],
+            cost: 18,
+            stationName: "محطة القطار",
+            category: "ريفية"
+        },
+        {
+            id: "S1",
+            from: "الجامعة",
+            to: "بلقاس",
+            stops: ["الجامعة", "المشاية", "بلقاس"],
+            estimatedTime: "25 - 30 ",
+            distance: 18,
+            nearest: ["مجمع المصالح ببلقاس", "مستشفى بلقاس"],
+            cost: 20,
+            stationName: "محطة الجامعة",
+            category: "سريعة"
+        },
+        {
+            id: "S2",
+            from: "سندوب",
+            to: "المنصورة الجديدة",
+            stops: ["سندوب", "المنصورة الجديدة"],
+            estimatedTime: "30 - 35 ",
+            distance: 25,
+            nearest: ["جامعة المنصورة الجديدة", "الحي السكني"],
+            cost: 22,
+            stationName: "محطة سندوب",
+            category: "سريعة"
+        },
+        {
+            id: "S3",
+            from: "المحطة",
+            to: "ميت غمر",
+            stops: ["المحطة", "ميت غمر"],
+            estimatedTime: "35 - 40 ",
+            distance: 30,
+            nearest: ["مستشفى ميت غمر العام", "محطة القطار ميت غمر"],
+            cost: 25,
+            stationName: "محطة القطار",
+            category: "سريعة"
+        },
+        {
+            id: "S4",
+            from: "الموقف الجديد",
+            to: "كفر الشيخ",
+            stops: ["الموقف الجديد", "بيلا"],
+            estimatedTime: "60 - 90 ",
+            distance: 60,
+            nearest: ["مستشفى ميت غمر العام", "محطة القطار ميت غمر"],
+            cost: 25,
+            stationName: "محطة القطار",
+            category: "ريفية"
+        },
+        {
+            id: "S5",
+            from: "الجامعه",
+            to: "الموقف الجديد",
+            stops: ["طلخا", "الصينيه"],
+            estimatedTime: "60 - 90 ",
+            distance: 55,
+            nearest: ["مستشفى ميت غمر العام", "محطة القطار ميت غمر"],
+            cost: 25,
+            stationName: "محطة القطار",
+            category: "ريفية"
+        }
+    ]
+};
